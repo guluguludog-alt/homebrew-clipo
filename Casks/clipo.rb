@@ -1,6 +1,6 @@
 cask "clipo" do
-  version "1.3.6"
-  sha256 "68fdf4bc4849eda27007b24b5accff3f2656c01c139e09426687713137ce178c"
+  version "1.3.7"
+  sha256 "c86b2ef477819af5c4735d567692c0265d8f52d6de14d1cf02d3851f3d3d250c"
 
   url "https://github.com/guluguludog-alt/clipo/releases/download/v#{version}/Clipo_Homebrew.dmg"
   name "Clipo"
